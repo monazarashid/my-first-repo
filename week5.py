@@ -43,6 +43,9 @@
 # for i in range(1,21):
 #     print(i)
 
-friends = ["Anna", "Bruno", "Carla"]
-for friends in friends:
-    print("Hi,", friends)
+# friends = ["Anna", "Bruno", "Carla"]
+# for friends in friends:
+#     print("Hi,", friends)
+
+
+
