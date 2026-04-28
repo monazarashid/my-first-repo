@@ -47,5 +47,23 @@
 # for friends in friends:
 #     print("Hi,", friends)
 
+# for number in range(20,1,-2):
+#     print(number)
+# print("Done!")
 
+# total = 0
+
+# for i in range(1, 101):
+#     total += i
+
+# print(total)
+
+# word = "programming"
+# count = 0
+
+# for letter in word:
+#     if letter in "aeiou":
+#         count += 1
+
+# print(count)
 
