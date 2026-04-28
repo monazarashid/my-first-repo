@@ -67,3 +67,48 @@
 
 # print(count)
 
+numbers = [3, 8, 15, 22, 7]
+
+# for n in numbers:
+#     if n % 2 == 0:
+#         print(n, "is even")
+#     else:
+#         print(n, "is odd")
+
+# for i in range(5):
+#     for j in range(1, 6):
+#         print(j, end=" ")
+#     print()
+
+# for i in range(1, 6):
+#     for j in range(1, 6):
+#         print(i, "*", j, "=", i*j)
+
+# numbers = [4, 19, 2, 8, 11]
+
+# largest = numbers[0]
+
+# for n in numbers:
+#     if n > largest:
+#         largest = n
+
+# print(largest)
+
+# for i in range(1, 11):
+#     print(i, i*i)
+
+# for i in range(1, 21):
+#     if i % 3 == 0 and i % 5 == 0:
+#         print("FizzBuzz")
+#     elif i % 3 == 0:
+#         print("Fizz")
+#     elif i % 5 == 0:
+#         print("Buzz")
+#     else:
+#         print(i)
+
+# names = ["lili", "anna", "bella", "mila", "leo"]
+
+# for name in names:
+#     if len(name) >= 3 and name[2] == "l":
+#         print(name)
